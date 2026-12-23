@@ -34,7 +34,7 @@ Upload a document → ask in plain English → get answers sourced strictly from
 
 | Layer         | Technology            |
 |---------------|-----------------------|
-| LLM           | Groq (LLaMA 3)        |
+| LLM           | Groq (GPT-OSS 20B)        |
 | Orchestration | LangChain             |
 | Vector Store  | FAISS                 |
 | Embeddings    | Sentence Transformers |
